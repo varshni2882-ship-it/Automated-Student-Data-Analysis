@@ -33,7 +33,8 @@ Project Workflow
 
 Output
 
-The project generates a cleaned student dataset and a student performance visualization chart.
+The project generates a cleaned student dataset and a student performance visualization chart.## Output
+![Output](output.png)
 
 Developed By
 
